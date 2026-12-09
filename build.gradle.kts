@@ -11,8 +11,8 @@ val wiremockVersion = "3.13.2"
 
 plugins {
     application
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
 }
 
 group = "no.navikt"
